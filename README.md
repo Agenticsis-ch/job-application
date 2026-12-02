@@ -50,4 +50,8 @@ React 19, TypeScript, Vite, Tailwind CSS, mammoth (DOCX text extraction), lucide
 
 Stable free tool. Issues are welcome; there is no feature roadmap.
 
+## License
+
+The code in this repository is licensed under [Apache-2.0](LICENSE). You may use, copy and change it.
+
 Built by Sofía Salazar Mora with Claude Code as pair programmer. A free tool by [Agenticsis](https://agenticsis.ch).
