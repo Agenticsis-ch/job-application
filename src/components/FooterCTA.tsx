@@ -6,10 +6,10 @@ export const FooterCTA: React.FC = () => {
       <p className="text-[13px] text-[#A3A3A3] font-normal text-center">
         Want this tool for your brand?{' '}
         <a
-          href="mailto:info@agenticsis.top"
+          href="mailto:info@agenticsis.ch"
           className="text-[#8b5cf6] hover:underline"
         >
-          info@agenticsis.top
+          info@agenticsis.ch
         </a>
         {' '}&mdash; we build AI-powered tools for your business.
       </p>
